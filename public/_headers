@@ -1,0 +1,15 @@
+# Cloudflare Pages 回應標頭（與 vercel.json 相同的安全設定）
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/js/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/css/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/vendor/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/images/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400

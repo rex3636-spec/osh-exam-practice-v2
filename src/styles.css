@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-surface: #f8fafc;
+  --ink: #0f172a;
+  --muted: #475569;
+  --brand: #0f2942;
+  --accent: #d97706;
+  --accent-soft: #fef3c7;
+  --ok: #059669;
+  --err: #dc2626;
+}
+body {
+  font-family: "Inter", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  background: var(--bg-surface);
+  color: var(--ink);
+}
+.tab-active {
+  background: var(--brand);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(15, 41, 66, 0.22);
+}
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+.match-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.fade-in {
+  animation: fadeIn 0.22s ease-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Custom scrollbar for code blocks */
+pre::-webkit-scrollbar { height: 8px; width: 8px; }
+pre::-webkit-scrollbar-thumb { background: #64748b; border-radius: 4px; }
+
+/* 隨機出題按鈕啟用狀態 */
+#btn-shuffle[aria-pressed="true"] {
+  background: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+}

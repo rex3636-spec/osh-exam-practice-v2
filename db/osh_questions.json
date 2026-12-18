@@ -922,7 +922,7 @@
     "type": "image",
     "category": "營造安全衛生設施標準",
     "prompt": "觀察下方施工架作業現場示意圖，該工作平台最明顯違反《營造安全衛生設施標準》的墜落防護缺失為何？",
-    "imageSrc": "user_uploaded_files/ttl=63d/tool_generated/watermarked_img_5551566320552498045.jpg",
+    "imageSrc": "images/d8dd7d3a7afeff66.jpg",
     "imageAlt": "施工架作業現場示意圖（一側缺少護欄）",
     "options": [
       "勞工未戴用安全帽",
@@ -939,7 +939,7 @@
     "type": "image",
     "category": "危害性化學品標示",
     "prompt": "觀察下方 GHS 化學品危害圖式（紅框菱形內為「圓圈上火焰」），此符號代表哪一類危害？",
-    "imageSrc": "user_uploaded_files/ttl=63d/tool_generated/watermarked_img_6948139918819889773.jpg",
+    "imageSrc": "images/51d8e7cdb36dd483.jpg",
     "imageAlt": "GHS 圓圈上火焰危害圖式",
     "options": [
       "易燃液體／易燃氣體",
@@ -43662,7 +43662,7 @@
     "type": "image",
     "category": "營造安全衛生設施標準",
     "prompt": "觀察下方防墜護欄示意圖，標示「?」之上欄杆高度至少應為多少公分？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iNjAiIHkxPSIyNDAiIHgyPSI1NDAiIHkyPSIyNDAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHJlY3QgeD0iMTQwIiB5PSI5MCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjE1MCIgZmlsbD0iIzQ3NTU2OSIvPjxyZWN0IHg9IjQ1MCIgeT0iOTAiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxNTAiIGZpbGw9IiM0NzU1NjkiLz48cmVjdCB4PSIxNDAiIHk9IjkwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjEyIiBmaWxsPSIjZGMyNjI2Ii8+PHJlY3QgeD0iMTQwIiB5PSIxNjAiIHdpZHRoPSIzMjAiIGhlaWdodD0iOCIgZmlsbD0iIzBmNzY2ZSIvPjxyZWN0IHg9IjE0MCIgeT0iMjE4IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIyIiBmaWxsPSIjZDk3NzA2Ii8+PHRleHQgeD0iMzAwIiB5PSI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNkYzI2MjYiPuS4iuashOadhumrmOW6piA9ID8gY20g5Lul5LiKPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMGY3NjZlIj7kuK3mrITmnYYgKDM14oCTNTUgY20pPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZiI+6IWz6La+5p2/IOKJpSAxMCBjbTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/9a22066f751afe59.svg",
     "imageAlt": "營造安全衛生設施標準示意圖",
     "options": [
       "75 公分",
@@ -43679,7 +43679,7 @@
     "type": "image",
     "category": "營造安全衛生設施標準",
     "prompt": "觀察下方護欄側面標示，橘色底部「腳趾板」高度至少應為多少公分？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iNjAiIHkxPSIyNDAiIHgyPSI1NDAiIHkyPSIyNDAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHJlY3QgeD0iMTQwIiB5PSI5MCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjE1MCIgZmlsbD0iIzQ3NTU2OSIvPjxyZWN0IHg9IjQ1MCIgeT0iOTAiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxNTAiIGZpbGw9IiM0NzU1NjkiLz48cmVjdCB4PSIxNDAiIHk9IjkwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMGY3NjZlIi8+PHJlY3QgeD0iMTQwIiB5PSIxNjAiIHdpZHRoPSIzMjAiIGhlaWdodD0iOCIgZmlsbD0iIzBmNzY2ZSIvPjxyZWN0IHg9IjE0MCIgeT0iMjE2IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjI0IiBmaWxsPSIjZWE1ODBjIi8+PHRleHQgeD0iMzAwIiB5PSI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzBmNzY2ZSI+5LiK5qyE5p2GIOKJpSA5MCBjbTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjIzMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmYiPuiFs+i2vuadv+mrmOW6piA9ID8gY208L3RleHQ+PC9zdmc+",
+    "imageSrc": "images/b14980c47a5a520d.svg",
     "imageAlt": "營造安全衛生設施標準示意圖",
     "options": [
       "5 公分",
@@ -43696,7 +43696,7 @@
     "type": "image",
     "category": "高壓氣體勞工安全規則",
     "prompt": "觀察下方黑色瓶身之高壓氣體鋼瓶，依台灣 CNS 顏色識別標準應為哪一種氣體？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyNjAiIHk9IjYwIiB3aWR0aD0iODAiIGhlaWdodD0iMTg1IiByeD0iMjgiIGZpbGw9IiMxMTE4MjciIHN0cm9rZT0iIzM3NDE1MSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjg1IiB5PSIzNCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iIzljYTNhZiIvPjxyZWN0IHg9IjI3NSIgeT0iMjIiIHdpZHRoPSI1MCIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiM2YjcyODAiLz48dGV4dCB4PSIzMDAiIHk9IjE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPum7keiJsumLvOeTtjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjI3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzMzNDE1NSI+Q05TIOmrmOWjk+awo+mrlOitmOWIpTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/36ef0ff4f68498ad.svg",
     "imageAlt": "高壓氣體勞工安全規則示意圖",
     "options": [
       "氧氣",
@@ -43713,7 +43713,7 @@
     "type": "image",
     "category": "高壓氣體勞工安全規則",
     "prompt": "觀察下方紅色瓶身之高壓氣體鋼瓶，依台灣 CNS 顏色識別標準應為哪一種氣體？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyNjAiIHk9IjYwIiB3aWR0aD0iODAiIGhlaWdodD0iMTg1IiByeD0iMjgiIGZpbGw9IiNkYzI2MjYiIHN0cm9rZT0iIzk5MWIxYiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjg1IiB5PSIzNCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iIzljYTNhZiIvPjxyZWN0IHg9IjI3NSIgeT0iMjIiIHdpZHRoPSI1MCIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiM2YjcyODAiLz48dGV4dCB4PSIzMDAiIHk9IjE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPue0heiJsumLvOeTtjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjI3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzMzNDE1NSI+Q05TIOmrmOWjk+awo+mrlOitmOWIpTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/2cd2d24f35effb0a.svg",
     "imageAlt": "高壓氣體勞工安全規則示意圖",
     "options": [
       "氧氣",
@@ -43730,7 +43730,7 @@
     "type": "image",
     "category": "高壓氣體勞工安全規則",
     "prompt": "觀察下方綠色瓶身之高壓氣體鋼瓶，依台灣 CNS 顏色識別標準應為哪一種氣體？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyNjAiIHk9IjYwIiB3aWR0aD0iODAiIGhlaWdodD0iMTg1IiByeD0iMjgiIGZpbGw9IiMxNTgwM2QiIHN0cm9rZT0iIzE2NjUzNCIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjg1IiB5PSIzNCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iIzljYTNhZiIvPjxyZWN0IHg9IjI3NSIgeT0iMjIiIHdpZHRoPSI1MCIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiM2YjcyODAiLz48dGV4dCB4PSIzMDAiIHk9IjE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPue2oOiJsumLvOeTtjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjI3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzMzNDE1NSI+Q05TIOmrmOWjk+awo+mrlOitmOWIpTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/997fdbcdb8ad1028.svg",
     "imageAlt": "高壓氣體勞工安全規則示意圖",
     "options": [
       "氧氣",
@@ -43747,7 +43747,7 @@
     "type": "image",
     "category": "高壓氣體勞工安全規則",
     "prompt": "觀察下方藍色瓶身之高壓氣體鋼瓶，依台灣 CNS 顏色識別標準應為哪一種氣體？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyNjAiIHk9IjYwIiB3aWR0aD0iODAiIGhlaWdodD0iMTg1IiByeD0iMjgiIGZpbGw9IiMxZDRlZDgiIHN0cm9rZT0iIzFlNDBhZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjg1IiB5PSIzNCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iIzljYTNhZiIvPjxyZWN0IHg9IjI3NSIgeT0iMjIiIHdpZHRoPSI1MCIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiM2YjcyODAiLz48dGV4dCB4PSIzMDAiIHk9IjE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuiXjeiJsumLvOeTtjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjI3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzMzNDE1NSI+Q05TIOmrmOWjk+awo+mrlOitmOWIpTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/8ee03fff9521dfcf.svg",
     "imageAlt": "高壓氣體勞工安全規則示意圖",
     "options": [
       "氧氣",
@@ -43764,7 +43764,7 @@
     "type": "image",
     "category": "危害性化學品標示及通識規則",
     "prompt": "觀察下方紅框菱形 GHS 圖式（黑色火焰符號），該圖式主要代表何種危害？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjMwMCwzNSA0MTUsMTUwIDMwMCwyNjUgMTg1LDE1MCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEwIi8+PHBhdGggZD0iTTMwMCw5MCBDMzI1LDEzMCAzNDUsMTQ1IDMzMCwxODUgQzMyMCwyMDUgMjgwLDIwNSAyNzAsMTg1IEMyNTUsMTU1IDI3OCwxMzIgMzAwLDkwIFoiIGZpbGw9IiMxMTE4MjciLz48L3N2Zz4=",
+    "imageSrc": "images/b3fa86a30fc11e7c.svg",
     "imageAlt": "危害性化學品標示及通識規則示意圖",
     "options": [
       "急毒性",
@@ -43781,7 +43781,7 @@
     "type": "image",
     "category": "危害性化學品標示及通識規則",
     "prompt": "觀察下方紅框菱形 GHS 圖式（黑色驚嘆號符號），該圖式代表何種危害？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjMwMCwzNSA0MTUsMTUwIDMwMCwyNjUgMTg1LDE1MCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEwIi8+PHJlY3QgeD0iMjkxIiB5PSI5NSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjcyIiByeD0iNiIgZmlsbD0iIzExMTgyNyIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE4OCIgcj0iMTAiIGZpbGw9IiMxMTE4MjciLz48L3N2Zz4=",
+    "imageSrc": "images/1537c591a1e12ead.svg",
     "imageAlt": "危害性化學品標示及通識規則示意圖",
     "options": [
       "爆炸物",
@@ -43798,7 +43798,7 @@
     "type": "image",
     "category": "電氣安全",
     "prompt": "觀察下方漏電斷路器規格標籤（30mA / 0.1s），此類斷路器屬於何種等級？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxNzAiIHk9IjY1IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE3MCIgcng9IjEyIiBmaWxsPSIjZTJlOGYwIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjIwMCIgeT0iOTUiIHdpZHRoPSIyMDAiIGhlaWdodD0iNTUiIHJ4PSI2IiBmaWxsPSIjMGYyOTQyIi8+PHRleHQgeD0iMzAwIiB5PSIxMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmJiZjI0Ij4zMG1BIMK3IDAuMXM8L3RleHQ+PGNpcmNsZSBjeD0iMjM1IiBjeT0iMTkyIiByPSIxNCIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjIzNSIgeT0iMTk3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjZmZmIj5UPC90ZXh0Pjx0ZXh0IHg9IjMyNSIgeT0iMTk3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+5ryP6Zu75pa36Lev5ZmoPC90ZXh0Pjwvc3ZnPg==",
+    "imageSrc": "images/21073d7ae0938559.svg",
     "imageAlt": "電氣安全示意圖",
     "options": [
       "低敏感度延時型",
@@ -43815,7 +43815,7 @@
     "type": "image",
     "category": "缺氧症預防規則",
     "prompt": "觀察下方四用氣體偵測儀螢幕顯示（O₂: 16.5%），現場人員應立即如何處置？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxODAiIHk9IjU1IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjE5MCIgcng9IjE4IiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjIwNSIgeT0iODUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTAwIiByeD0iOCIgZmlsbD0iIzA2NGUzYiIvPjx0ZXh0IHg9IjMwMCIgeT0iMTIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmaWxsPSIjYTdmM2QwIj5HQVMgREVURUNUT1I8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmNhNWE1Ij5P4oKCOiAxNi41JTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmYmJmMjQiPkFMQVJNOiDkvY7msKforabloLE8L3RleHQ+PC9zdmc+",
+    "imageSrc": "images/87f456b8cae89bdc.svg",
     "imageAlt": "缺氧症預防規則示意圖",
     "options": [
       "繼續進入加速施工",
@@ -43832,7 +43832,7 @@
     "type": "image",
     "category": "火災爆炸預防",
     "prompt": "觀察下方可燃性氣體偵測儀顯示（LEL: 35%），依規定現場應採取何種處置？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxODAiIHk9IjU1IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjE5MCIgcng9IjE4IiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjIwNSIgeT0iODUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTAwIiByeD0iOCIgZmlsbD0iIzdmMWQxZCIvPjx0ZXh0IHg9IjMwMCIgeT0iMTIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmaWxsPSIjZmVjYWNhIj5DT01CVVNUSUJMRSBHQVM8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj5MRUw6IDM1JTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmYmJmMjQiPumBlCAzMCUg5Lul5LiK6K2m5oiS5YC8PC90ZXh0Pjwvc3ZnPg==",
+    "imageSrc": "images/2ab48b10c8d88960.svg",
     "imageAlt": "火災爆炸預防示意圖",
     "options": [
       "照常進行電焊動火",
@@ -43849,7 +43849,7 @@
     "type": "image",
     "category": "通風換氣計算",
     "prompt": "觀察下方排氣氣罩示意圖（四面圍繞作業源，僅留正面操作開口），屬於哪一種氣罩？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxNzAiIHk9IjcwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE2MCIgZmlsbD0iI2UwZjJmZSIgc3Ryb2tlPSIjMDM2OWExIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iMzAwIiB5MT0iNzAiIHgyPSIzMDAiIHkyPSIyNSIgc3Ryb2tlPSIjMDM2OWExIiBzdHJva2Utd2lkdGg9IjE4Ii8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTc1IiByPSIyNCIgZmlsbD0iI2Y5NzMxNiIvPjx0ZXh0IHg9IjMwMCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmaWxsPSIjZmZmIj7msaHmn5PmupA8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIyNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMwZjE3MmEiPumZpOato+mdoumWi+WPo+Wklu+8jOWFtumkmOWQhOmdouWdh+WcjemWiTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/955ca7059855fd75.svg",
     "imageAlt": "通風換氣計算示意圖",
     "options": [
       "包圍型氣罩（圍閉型）",
@@ -43866,7 +43866,7 @@
     "type": "image",
     "category": "職業安全衛生設施規則",
     "prompt": "觀察下方廠房平面通道圖，標示「?」之主要人行道寬度至少應達多少公尺？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSI4MCIgeT0iNzAiIHdpZHRoPSIxNzAiIGhlaWdodD0iMTYwIiBmaWxsPSIjY2JkNWUxIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE2NSIgeT0iMTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFlMjkzYiI+5qmf5qKw6Kit5YKZIEE8L3RleHQ+PHJlY3QgeD0iMzUwIiB5PSI3MCIgd2lkdGg9IjE3MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNjYmQ1ZTEiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDM1IiB5PSIxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMWUyOTNiIj7mqZ/morDoqK3lgpkgQjwvdGV4dD48bGluZSB4MT0iMjUwIiB5MT0iMTUwIiB4Mj0iMzUwIiB5Mj0iMTUwIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iNCIvPjx0ZXh0IHg9IjMwMCIgeT0iMTM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmNzY2ZSI+PyBtIOS7peS4ijwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjI2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzMzNDE1NSI+5Li76KaB5Lq66KGM6YGT5a+s5bqm5qiZ56S6PC90ZXh0Pjwvc3ZnPg==",
+    "imageSrc": "images/c15d4ff8777937d1.svg",
     "imageAlt": "職業安全衛生設施規則示意圖",
     "options": [
       "0.6 公尺",
@@ -43883,7 +43883,7 @@
     "type": "image",
     "category": "噪音危害預防",
     "prompt": "下方聲級計顯示作業場所連續噪音為 95 dBA，依規定每日最長容許暴露幾小時？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxOTAiIHk9IjU1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE5MCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIi8+PHJlY3QgeD0iMjE1IiB5PSI4NSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI5MCIgcng9IjgiIGZpbGw9IiMxZTI5M2IiLz48dGV4dCB4PSIzMDAiIHk9IjE0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmYWNjMTUiPjk1IGRCQTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2UyZThmMCI+U291bmQgTGV2ZWwgTWV0ZXI8L3RleHQ+PC9zdmc+",
+    "imageSrc": "images/d306619a7e8f48cb.svg",
     "imageAlt": "噪音危害預防示意圖",
     "options": [
       "2 小時",
@@ -43900,7 +43900,7 @@
     "type": "image",
     "category": "噪音危害預防",
     "prompt": "下方聲級計顯示連續噪音為 100 dBA，依規定每日最長容許暴露幾小時？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxOTAiIHk9IjU1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE5MCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIi8+PHJlY3QgeD0iMjE1IiB5PSI4NSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI5MCIgcng9IjgiIGZpbGw9IiMxZTI5M2IiLz48dGV4dCB4PSIzMDAiIHk9IjE0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmOTczMTYiPjEwMCBkQkE8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNlMmU4ZjAiPlNvdW5kIExldmVsIE1ldGVyPC90ZXh0Pjwvc3ZnPg==",
+    "imageSrc": "images/2fb0e4eae62d90f7.svg",
     "imageAlt": "噪音危害預防示意圖",
     "options": [
       "1 小時",
@@ -43917,7 +43917,7 @@
     "type": "image",
     "category": "噪音危害預防",
     "prompt": "下方聲級計顯示連續噪音達 116 dBA，是否超過法定任何時間之連續噪音上限？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxOTAiIHk9IjU1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE5MCIgcng9IjE2IiBmaWxsPSIjNDUwYTBhIi8+PHJlY3QgeD0iMjE1IiB5PSI4NSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI5MCIgcng9IjgiIGZpbGw9IiM3ZjFkMWQiLz48dGV4dCB4PSIzMDAiIHk9IjE0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPjExNiBkQkE8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNmZWNhY2EiPumAo+e6jOaAp+WZqumfs+WNs+aZguWAvDwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/60c53a81aca010af.svg",
     "imageAlt": "噪音危害預防示意圖",
     "options": [
       "未超過（上限 140 dBA）",
@@ -43934,7 +43934,7 @@
     "type": "image",
     "category": "營造安全衛生設施標準",
     "prompt": "觀察下方露天開挖斷面圖，開挖深度 H = 1.8 m，依規定應採取何種措施？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSI2MCIgeT0iODAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTcwIiBmaWxsPSIjYTE2MjA3Ii8+PHJlY3QgeD0iMzgwIiB5PSI4MCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNzAiIGZpbGw9IiNhMTYyMDciLz48bGluZSB4MT0iMjIwIiB5MT0iODAiIHgyPSIyMjAiIHkyPSIyNTAiIHN0cm9rZT0iIzcxM2YxMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGxpbmUgeDE9IjM4MCIgeTE9IjgwIiB4Mj0iMzgwIiB5Mj0iMjUwIiBzdHJva2U9IiM3MTNmMTIiIHN0cm9rZS13aWR0aD0iNCIvPjxsaW5lIHgxPSIyMjAiIHkxPSIyNTAiIHgyPSIzODAiIHkyPSIyNTAiIHN0cm9rZT0iIzcxM2YxMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHRleHQgeD0iMzAwIiB5PSIxNzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZGMyNjI2Ij5IID0gMS44IG08L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzQxNTUiPuacquioreaTi+Wcn+ioreaWvTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/0cbc422bdedc238e.svg",
     "imageAlt": "營造安全衛生設施標準示意圖",
     "options": [
       "免設任何防護",
@@ -43951,7 +43951,7 @@
     "type": "image",
     "category": "採光照明",
     "prompt": "觀察下方照度計量測「精密作業」工作台為 210 Lux，是否符合法定最低標準？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxOTAiIHk9IjU1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE5MCIgcng9IjE2IiBmaWxsPSIjMWUyOTNiIi8+PHJlY3QgeD0iMjE1IiB5PSI4NSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI5MCIgcng9IjgiIGZpbGw9IiNmZWYzYzciLz48dGV4dCB4PSIzMDAiIHk9IjE0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiM5MjQwMGUiPjIxMCBMdXg8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNlMmU4ZjAiPueyvuWvhuS9nOalreW3peS9nOWPsOmHj+a4rDwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/ff921831d9876b20.svg",
     "imageAlt": "採光照明示意圖",
     "options": [
       "符合（門檻 100 Lux）",
@@ -43968,7 +43968,7 @@
     "type": "image",
     "category": "職業安全衛生設施規則",
     "prompt": "觀察下方高壓氣體鋼瓶室外日曬溫度計顯示 46℃，下列敘述何者正確？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyNjAiIHk9IjU1IiB3aWR0aD0iODAiIGhlaWdodD0iMTY1IiByeD0iMjYiIGZpbGw9IiMxMTE4MjciLz48cmVjdCB4PSIzODAiIHk9IjcwIiB3aWR0aD0iMzIiIGhlaWdodD0iMTMwIiByeD0iMTYiIGZpbGw9IiNlMmU4ZjAiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMzkwIiB5PSI5MiIgd2lkdGg9IjEyIiBoZWlnaHQ9Ijk1IiByeD0iNiIgZmlsbD0iI2RjMjYyNiIvPjxjaXJjbGUgY3g9IjM5NiIgY3k9IjE5NSIgcj0iMTQiIGZpbGw9IiNkYzI2MjYiLz48dGV4dCB4PSI0NTUiIHk9IjEzNSIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNkYzI2MjYiPjQ24oSDPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMjYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMzM0MTU1Ij7pq5jlo5PmsKPpq5TlrrnlmajlrqTlpJblhLLlrZjnkrDlooM8L3RleHQ+PC9zdmc+",
+    "imageSrc": "images/bd0341a296d36589.svg",
     "imageAlt": "職業安全衛生設施規則示意圖",
     "options": [
       "符合規定",
@@ -43985,7 +43985,7 @@
     "type": "image",
     "category": "勞動檢查法",
     "prompt": "觀察下方來訪檢查人員畫面（未佩帶／無法出示勞動檢查證），事業單位依法得如何處理？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxNzAiIHk9IjU1IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE3NSIgcng9IjEyIiBmaWxsPSIjZmZmN2VkIiBzdHJva2U9IiNjMjQxMGMiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjMwMCIgeT0iMTIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzlhMzQxMiI+5pyq5oyB5pyJ5Yue5YuV5qqi5p+l6K2JPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmaWxsPSIjN2MyZDEyIj7kvoboqKrogIXopoHmsYLnq4vljbPoqr/plrHolqros4flhoo8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiM0NzU1NjkiPuS+neOAiuWLnuWLleaqouafpeazleOAi+esrDIy5qKdPC90ZXh0Pjwvc3ZnPg==",
+    "imageSrc": "images/fb8bfda0f28a4b80.svg",
     "imageAlt": "勞動檢查法示意圖",
     "options": [
       "仍必須無條件開放",
@@ -44002,7 +44002,7 @@
     "type": "image",
     "category": "職場霸凌防治",
     "prompt": "觀察下方企業人數分級圖，標示「?」區間（10～29 人）依法最低必須完成哪一項職場霸凌義務？",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSI2MCIgeT0iMTEwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEwMCIgcng9IjgiIGZpbGw9IiNjYmQ1ZTEiLz48dGV4dCB4PSIxMzAiIHk9IjE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxZTI5M2IiPiZsdDsgMTAg5Lq6PC90ZXh0Pjx0ZXh0IHg9IjEzMCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMzM0MTU1Ij7lv4XopoHpmLLmsrvmjqrmlr08L3RleHQ+PHJlY3QgeD0iMjMwIiB5PSI5NSIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMTUiIHJ4PSI4IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzAwIiB5PSIxNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmIj4xMOKAkzI5IOS6uiAoPyk8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNjY2ZiZjEiPuWFrOmWi+aPreekuuS9leeJqe+8nzwvdGV4dD48cmVjdCB4PSI0MDAiIHk9Ijc1IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzNSIgcng9IjgiIGZpbGw9IiMwZjI5NDIiLz48dGV4dCB4PSI0NzAiIHk9IjEzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmYmJmMjQiPjMwIOS6uuS7peS4ijwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjE2NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2UyZThmMCI+6Ziy5rK7K+eUs+iotCvmh7LomZU8L3RleHQ+PC9zdmc+",
+    "imageSrc": "images/e306057652c028eb.svg",
     "imageAlt": "職場霸凌防治示意圖",
     "options": [
       "無須任何措施",
@@ -44019,7 +44019,7 @@
     "type": "image",
     "category": "營造安全衛生設施標準",
     "prompt": "觀察下方防墜護欄示意圖，標示「?」之上欄杆高度至少應為多少公分？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iNjAiIHkxPSIyNDAiIHgyPSI1NDAiIHkyPSIyNDAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHJlY3QgeD0iMTQwIiB5PSI5MCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjE1MCIgZmlsbD0iIzQ3NTU2OSIvPjxyZWN0IHg9IjQ1MCIgeT0iOTAiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxNTAiIGZpbGw9IiM0NzU1NjkiLz48cmVjdCB4PSIxNDAiIHk9IjkwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjEyIiBmaWxsPSIjZGMyNjI2Ii8+PHJlY3QgeD0iMTQwIiB5PSIxNjAiIHdpZHRoPSIzMjAiIGhlaWdodD0iOCIgZmlsbD0iIzBmNzY2ZSIvPjxyZWN0IHg9IjE0MCIgeT0iMjE4IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIyIiBmaWxsPSIjZDk3NzA2Ii8+PHRleHQgeD0iMzAwIiB5PSI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNkYzI2MjYiPuS4iuashOadhumrmOW6piA9ID8gY20g5Lul5LiKPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMGY3NjZlIj7kuK3mrITmnYYgKDM14oCTNTUgY20pPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZiI+6IWz6La+5p2/IOKJpSAxMCBjbTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/9a22066f751afe59.svg",
     "imageAlt": "營造安全衛生設施標準示意圖",
     "options": [
       "75 公分",
@@ -44036,7 +44036,7 @@
     "type": "image",
     "category": "營造安全衛生設施標準",
     "prompt": "觀察下方護欄側面標示，橘色底部「腳趾板」高度至少應為多少公分？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iNjAiIHkxPSIyNDAiIHgyPSI1NDAiIHkyPSIyNDAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHJlY3QgeD0iMTQwIiB5PSI5MCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjE1MCIgZmlsbD0iIzQ3NTU2OSIvPjxyZWN0IHg9IjQ1MCIgeT0iOTAiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxNTAiIGZpbGw9IiM0NzU1NjkiLz48cmVjdCB4PSIxNDAiIHk9IjkwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMGY3NjZlIi8+PHJlY3QgeD0iMTQwIiB5PSIxNjAiIHdpZHRoPSIzMjAiIGhlaWdodD0iOCIgZmlsbD0iIzBmNzY2ZSIvPjxyZWN0IHg9IjE0MCIgeT0iMjE2IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjI0IiBmaWxsPSIjZWE1ODBjIi8+PHRleHQgeD0iMzAwIiB5PSI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzBmNzY2ZSI+5LiK5qyE5p2GIOKJpSA5MCBjbTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjIzMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmYiPuiFs+i2vuadv+mrmOW6piA9ID8gY208L3RleHQ+PC9zdmc+",
+    "imageSrc": "images/b14980c47a5a520d.svg",
     "imageAlt": "營造安全衛生設施標準示意圖",
     "options": [
       "5 公分",
@@ -44053,7 +44053,7 @@
     "type": "image",
     "category": "高壓氣體勞工安全規則",
     "prompt": "觀察下方黑色瓶身之高壓氣體鋼瓶，依台灣 CNS 顏色識別標準應為哪一種氣體？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyNjAiIHk9IjYwIiB3aWR0aD0iODAiIGhlaWdodD0iMTg1IiByeD0iMjgiIGZpbGw9IiMxMTE4MjciIHN0cm9rZT0iIzM3NDE1MSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjg1IiB5PSIzNCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iIzljYTNhZiIvPjxyZWN0IHg9IjI3NSIgeT0iMjIiIHdpZHRoPSI1MCIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiM2YjcyODAiLz48dGV4dCB4PSIzMDAiIHk9IjE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPum7keiJsumLvOeTtjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjI3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzMzNDE1NSI+Q05TIOmrmOWjk+awo+mrlOitmOWIpTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/36ef0ff4f68498ad.svg",
     "imageAlt": "高壓氣體勞工安全規則示意圖",
     "options": [
       "氧氣",
@@ -44070,7 +44070,7 @@
     "type": "image",
     "category": "高壓氣體勞工安全規則",
     "prompt": "觀察下方紅色瓶身之高壓氣體鋼瓶，依台灣 CNS 顏色識別標準應為哪一種氣體？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyNjAiIHk9IjYwIiB3aWR0aD0iODAiIGhlaWdodD0iMTg1IiByeD0iMjgiIGZpbGw9IiNkYzI2MjYiIHN0cm9rZT0iIzk5MWIxYiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjg1IiB5PSIzNCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iIzljYTNhZiIvPjxyZWN0IHg9IjI3NSIgeT0iMjIiIHdpZHRoPSI1MCIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiM2YjcyODAiLz48dGV4dCB4PSIzMDAiIHk9IjE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPue0heiJsumLvOeTtjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjI3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzMzNDE1NSI+Q05TIOmrmOWjk+awo+mrlOitmOWIpTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/2cd2d24f35effb0a.svg",
     "imageAlt": "高壓氣體勞工安全規則示意圖",
     "options": [
       "氧氣",
@@ -44087,7 +44087,7 @@
     "type": "image",
     "category": "高壓氣體勞工安全規則",
     "prompt": "觀察下方綠色瓶身之高壓氣體鋼瓶，依台灣 CNS 顏色識別標準應為哪一種氣體？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyNjAiIHk9IjYwIiB3aWR0aD0iODAiIGhlaWdodD0iMTg1IiByeD0iMjgiIGZpbGw9IiMxNTgwM2QiIHN0cm9rZT0iIzE2NjUzNCIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjg1IiB5PSIzNCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iIzljYTNhZiIvPjxyZWN0IHg9IjI3NSIgeT0iMjIiIHdpZHRoPSI1MCIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiM2YjcyODAiLz48dGV4dCB4PSIzMDAiIHk9IjE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPue2oOiJsumLvOeTtjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjI3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzMzNDE1NSI+Q05TIOmrmOWjk+awo+mrlOitmOWIpTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/997fdbcdb8ad1028.svg",
     "imageAlt": "高壓氣體勞工安全規則示意圖",
     "options": [
       "氧氣",
@@ -44104,7 +44104,7 @@
     "type": "image",
     "category": "高壓氣體勞工安全規則",
     "prompt": "觀察下方藍色瓶身之高壓氣體鋼瓶，依台灣 CNS 顏色識別標準應為哪一種氣體？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyNjAiIHk9IjYwIiB3aWR0aD0iODAiIGhlaWdodD0iMTg1IiByeD0iMjgiIGZpbGw9IiMxZDRlZDgiIHN0cm9rZT0iIzFlNDBhZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjg1IiB5PSIzNCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iIzljYTNhZiIvPjxyZWN0IHg9IjI3NSIgeT0iMjIiIHdpZHRoPSI1MCIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiM2YjcyODAiLz48dGV4dCB4PSIzMDAiIHk9IjE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuiXjeiJsumLvOeTtjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjI3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzMzNDE1NSI+Q05TIOmrmOWjk+awo+mrlOitmOWIpTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/8ee03fff9521dfcf.svg",
     "imageAlt": "高壓氣體勞工安全規則示意圖",
     "options": [
       "氧氣",
@@ -44121,7 +44121,7 @@
     "type": "image",
     "category": "危害性化學品標示及通識規則",
     "prompt": "觀察下方紅框菱形 GHS 圖式（黑色火焰符號），該圖式主要代表何種危害？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjMwMCwzNSA0MTUsMTUwIDMwMCwyNjUgMTg1LDE1MCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEwIi8+PHBhdGggZD0iTTMwMCw5MCBDMzI1LDEzMCAzNDUsMTQ1IDMzMCwxODUgQzMyMCwyMDUgMjgwLDIwNSAyNzAsMTg1IEMyNTUsMTU1IDI3OCwxMzIgMzAwLDkwIFoiIGZpbGw9IiMxMTE4MjciLz48L3N2Zz4=",
+    "imageSrc": "images/b3fa86a30fc11e7c.svg",
     "imageAlt": "危害性化學品標示及通識規則示意圖",
     "options": [
       "急毒性",
@@ -44138,7 +44138,7 @@
     "type": "image",
     "category": "危害性化學品標示及通識規則",
     "prompt": "觀察下方紅框菱形 GHS 圖式（黑色驚嘆號符號），該圖式代表何種危害？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjMwMCwzNSA0MTUsMTUwIDMwMCwyNjUgMTg1LDE1MCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEwIi8+PHJlY3QgeD0iMjkxIiB5PSI5NSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjcyIiByeD0iNiIgZmlsbD0iIzExMTgyNyIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE4OCIgcj0iMTAiIGZpbGw9IiMxMTE4MjciLz48L3N2Zz4=",
+    "imageSrc": "images/1537c591a1e12ead.svg",
     "imageAlt": "危害性化學品標示及通識規則示意圖",
     "options": [
       "爆炸物",
@@ -44155,7 +44155,7 @@
     "type": "image",
     "category": "電氣安全",
     "prompt": "觀察下方漏電斷路器規格標籤（30mA / 0.1s），此類斷路器屬於何種等級？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxNzAiIHk9IjY1IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE3MCIgcng9IjEyIiBmaWxsPSIjZTJlOGYwIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjIwMCIgeT0iOTUiIHdpZHRoPSIyMDAiIGhlaWdodD0iNTUiIHJ4PSI2IiBmaWxsPSIjMGYyOTQyIi8+PHRleHQgeD0iMzAwIiB5PSIxMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmJiZjI0Ij4zMG1BIMK3IDAuMXM8L3RleHQ+PGNpcmNsZSBjeD0iMjM1IiBjeT0iMTkyIiByPSIxNCIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjIzNSIgeT0iMTk3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjZmZmIj5UPC90ZXh0Pjx0ZXh0IHg9IjMyNSIgeT0iMTk3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+5ryP6Zu75pa36Lev5ZmoPC90ZXh0Pjwvc3ZnPg==",
+    "imageSrc": "images/21073d7ae0938559.svg",
     "imageAlt": "電氣安全示意圖",
     "options": [
       "低敏感度延時型",
@@ -44172,7 +44172,7 @@
     "type": "image",
     "category": "缺氧症預防規則",
     "prompt": "觀察下方四用氣體偵測儀螢幕顯示（O₂: 16.5%），現場人員應立即如何處置？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxODAiIHk9IjU1IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjE5MCIgcng9IjE4IiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjIwNSIgeT0iODUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTAwIiByeD0iOCIgZmlsbD0iIzA2NGUzYiIvPjx0ZXh0IHg9IjMwMCIgeT0iMTIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmaWxsPSIjYTdmM2QwIj5HQVMgREVURUNUT1I8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmNhNWE1Ij5P4oKCOiAxNi41JTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmYmJmMjQiPkFMQVJNOiDkvY7msKforabloLE8L3RleHQ+PC9zdmc+",
+    "imageSrc": "images/87f456b8cae89bdc.svg",
     "imageAlt": "缺氧症預防規則示意圖",
     "options": [
       "繼續進入加速施工",
@@ -44189,7 +44189,7 @@
     "type": "image",
     "category": "火災爆炸預防",
     "prompt": "觀察下方可燃性氣體偵測儀顯示（LEL: 35%），依規定現場應採取何種處置？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxODAiIHk9IjU1IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjE5MCIgcng9IjE4IiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjIwNSIgeT0iODUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTAwIiByeD0iOCIgZmlsbD0iIzdmMWQxZCIvPjx0ZXh0IHg9IjMwMCIgeT0iMTIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmaWxsPSIjZmVjYWNhIj5DT01CVVNUSUJMRSBHQVM8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj5MRUw6IDM1JTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmYmJmMjQiPumBlCAzMCUg5Lul5LiK6K2m5oiS5YC8PC90ZXh0Pjwvc3ZnPg==",
+    "imageSrc": "images/2ab48b10c8d88960.svg",
     "imageAlt": "火災爆炸預防示意圖",
     "options": [
       "照常進行電焊動火",
@@ -44206,7 +44206,7 @@
     "type": "image",
     "category": "通風換氣計算",
     "prompt": "觀察下方排氣氣罩示意圖（四面圍繞作業源，僅留正面操作開口），屬於哪一種氣罩？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxNzAiIHk9IjcwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE2MCIgZmlsbD0iI2UwZjJmZSIgc3Ryb2tlPSIjMDM2OWExIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iMzAwIiB5MT0iNzAiIHgyPSIzMDAiIHkyPSIyNSIgc3Ryb2tlPSIjMDM2OWExIiBzdHJva2Utd2lkdGg9IjE4Ii8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTc1IiByPSIyNCIgZmlsbD0iI2Y5NzMxNiIvPjx0ZXh0IHg9IjMwMCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmaWxsPSIjZmZmIj7msaHmn5PmupA8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIyNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMwZjE3MmEiPumZpOato+mdoumWi+WPo+Wklu+8jOWFtumkmOWQhOmdouWdh+WcjemWiTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/955ca7059855fd75.svg",
     "imageAlt": "通風換氣計算示意圖",
     "options": [
       "包圍型氣罩（圍閉型）",
@@ -44223,7 +44223,7 @@
     "type": "image",
     "category": "職業安全衛生設施規則",
     "prompt": "觀察下方廠房平面通道圖，標示「?」之主要人行道寬度至少應達多少公尺？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSI4MCIgeT0iNzAiIHdpZHRoPSIxNzAiIGhlaWdodD0iMTYwIiBmaWxsPSIjY2JkNWUxIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE2NSIgeT0iMTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFlMjkzYiI+5qmf5qKw6Kit5YKZIEE8L3RleHQ+PHJlY3QgeD0iMzUwIiB5PSI3MCIgd2lkdGg9IjE3MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNjYmQ1ZTEiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDM1IiB5PSIxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMWUyOTNiIj7mqZ/morDoqK3lgpkgQjwvdGV4dD48bGluZSB4MT0iMjUwIiB5MT0iMTUwIiB4Mj0iMzUwIiB5Mj0iMTUwIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iNCIvPjx0ZXh0IHg9IjMwMCIgeT0iMTM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmNzY2ZSI+PyBtIOS7peS4ijwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjI2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzMzNDE1NSI+5Li76KaB5Lq66KGM6YGT5a+s5bqm5qiZ56S6PC90ZXh0Pjwvc3ZnPg==",
+    "imageSrc": "images/c15d4ff8777937d1.svg",
     "imageAlt": "職業安全衛生設施規則示意圖",
     "options": [
       "0.6 公尺",
@@ -44240,7 +44240,7 @@
     "type": "image",
     "category": "噪音危害預防",
     "prompt": "下方聲級計顯示作業場所連續噪音為 95 dBA，依規定每日最長容許暴露幾小時？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxOTAiIHk9IjU1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE5MCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIi8+PHJlY3QgeD0iMjE1IiB5PSI4NSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI5MCIgcng9IjgiIGZpbGw9IiMxZTI5M2IiLz48dGV4dCB4PSIzMDAiIHk9IjE0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmYWNjMTUiPjk1IGRCQTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2UyZThmMCI+U291bmQgTGV2ZWwgTWV0ZXI8L3RleHQ+PC9zdmc+",
+    "imageSrc": "images/d306619a7e8f48cb.svg",
     "imageAlt": "噪音危害預防示意圖",
     "options": [
       "2 小時",
@@ -44257,7 +44257,7 @@
     "type": "image",
     "category": "噪音危害預防",
     "prompt": "下方聲級計顯示連續噪音為 100 dBA，依規定每日最長容許暴露幾小時？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxOTAiIHk9IjU1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE5MCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIi8+PHJlY3QgeD0iMjE1IiB5PSI4NSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI5MCIgcng9IjgiIGZpbGw9IiMxZTI5M2IiLz48dGV4dCB4PSIzMDAiIHk9IjE0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmOTczMTYiPjEwMCBkQkE8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNlMmU4ZjAiPlNvdW5kIExldmVsIE1ldGVyPC90ZXh0Pjwvc3ZnPg==",
+    "imageSrc": "images/2fb0e4eae62d90f7.svg",
     "imageAlt": "噪音危害預防示意圖",
     "options": [
       "1 小時",
@@ -44274,7 +44274,7 @@
     "type": "image",
     "category": "噪音危害預防",
     "prompt": "下方聲級計顯示連續噪音達 116 dBA，是否超過法定任何時間之連續噪音上限？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxOTAiIHk9IjU1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE5MCIgcng9IjE2IiBmaWxsPSIjNDUwYTBhIi8+PHJlY3QgeD0iMjE1IiB5PSI4NSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI5MCIgcng9IjgiIGZpbGw9IiM3ZjFkMWQiLz48dGV4dCB4PSIzMDAiIHk9IjE0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPjExNiBkQkE8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNmZWNhY2EiPumAo+e6jOaAp+WZqumfs+WNs+aZguWAvDwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/60c53a81aca010af.svg",
     "imageAlt": "噪音危害預防示意圖",
     "options": [
       "未超過（上限 140 dBA）",
@@ -44291,7 +44291,7 @@
     "type": "image",
     "category": "營造安全衛生設施標準",
     "prompt": "觀察下方露天開挖斷面圖，開挖深度 H = 1.8 m，依規定應採取何種措施？（圖示變題 2）",
-    "imageSrc": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSI2MCIgeT0iODAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTcwIiBmaWxsPSIjYTE2MjA3Ii8+PHJlY3QgeD0iMzgwIiB5PSI4MCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNzAiIGZpbGw9IiNhMTYyMDciLz48bGluZSB4MT0iMjIwIiB5MT0iODAiIHgyPSIyMjAiIHkyPSIyNTAiIHN0cm9rZT0iIzcxM2YxMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGxpbmUgeDE9IjM4MCIgeTE9IjgwIiB4Mj0iMzgwIiB5Mj0iMjUwIiBzdHJva2U9IiM3MTNmMTIiIHN0cm9rZS13aWR0aD0iNCIvPjxsaW5lIHgxPSIyMjAiIHkxPSIyNTAiIHgyPSIzODAiIHkyPSIyNTAiIHN0cm9rZT0iIzcxM2YxMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHRleHQgeD0iMzAwIiB5PSIxNzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZGMyNjI2Ij5IID0gMS44IG08L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzQxNTUiPuacquioreaTi+Wcn+ioreaWvTwvdGV4dD48L3N2Zz4=",
+    "imageSrc": "images/0cbc422bdedc238e.svg",
     "imageAlt": "營造安全衛生設施標準示意圖",
     "options": [
       "免設任何防護",

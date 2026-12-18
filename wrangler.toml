@@ -1,3 +1,6 @@
+# Cloudflare Pages：靜態檔在 public/，API 在 functions/api/questions.js
+# 請在 Pages 專案設定中加入 TURSO_DATABASE_URL 與 TURSO_AUTH_TOKEN（Secret）。
 name = "osh-exam-practice"
 pages_build_output_dir = "public"
 compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
