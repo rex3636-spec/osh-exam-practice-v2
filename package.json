@@ -1,0 +1,9 @@
+{
+  "name": "osh-exam-practice-turso",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@libsql/client": "^0.14.0"
+  }
+}
